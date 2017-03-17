@@ -14,12 +14,14 @@ Abrimos la aplicación XAMP como administrador
     Ledamos click en php.ini
     Y  vamos a cambiar  las  siguientes lineas:
 `
+
     ;extension=php_openssl.dll
     ;extension=php_curl.dll
     ;extension=php_sockets.dll
 `
     a:
 `
+
     extension=php_openssl.dll
     extension=php_curl.dll
     extension=php_sockets.dll
