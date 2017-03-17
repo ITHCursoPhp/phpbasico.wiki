@@ -5,9 +5,8 @@ Software necesario para antes del taller (windows 10).
 * Xampp https://www.apachefriends.org/download.html
 * Composer https://getcomposer.org/Composer-Setup.exe
 * [Atom](https://atom.io/) | [PhpStorm](https://www.jetbrains.com/phpstorm/download/)  | [SublimeText](https://www.sublimetext.com/)
-* Tener acceso a la terminal de windows
-
-Abrimos atom  como administrador (esto es para poder editar los archivos de sistema  que se van a modificar).
+* [Paquete de visual  studio 2013](http://www.microsoft.com/en-us/download/confirmation.aspx?id=40784)
+Tener permisos de adistrador (esto es para poder editar los archivos de sistema  que se van a modificar).
 
 Abrimos la aplicación XAMP como administrador
     En la sección de php, le damos click en config
