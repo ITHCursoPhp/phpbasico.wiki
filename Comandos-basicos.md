@@ -15,3 +15,7 @@
 * Inicializar el servidor de laravel
 
 `php artisan serve --host=tallerphp.dev --port=80`
+
+* Bajar el un proyecto
+
+`git clone git@github.com:ITHCursoPhp/phpbasicoweb.git`
