@@ -20,7 +20,6 @@ Abrimos la aplicación XAMP como administrador
 `
     a:
 `
-
     extension=php_openssl.dll
     extension=php_curl.dll
     extension=php_sockets.dll
