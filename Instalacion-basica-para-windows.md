@@ -29,7 +29,7 @@ Abrimos la aplicación XAMP como administrador
 
 Editamos el archivo  con permisos de administrador  C:\Windows\System32\drivers\etc\hosts y agregamos lo siguiente:
 
-127.0.0.1         tallerphp.dev
+`127.0.0.1         tallerphp.dev`
 
 Abrimos el CMD y no movemos al directorio  C:\xampp\htdocs, ejecutamos el siguiete comando:
 composer global require "laravel/installer"
