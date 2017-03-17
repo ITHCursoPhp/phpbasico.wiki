@@ -13,13 +13,18 @@ Abrimos la aplicación XAMP como administrador
     En la sección de php, le damos click en config
     Ledamos click en php.ini
     Y  vamos a cambiar  las  siguientes lineas:
+`
     ;extension=php_openssl.dll
     ;extension=php_curl.dll
     ;extension=php_sockets.dll
+`
     a:
+`
+
     extension=php_openssl.dll
     extension=php_curl.dll
     extension=php_sockets.dll
+`
 
 Editamos el archivo  con permisos de administrador  C:\Windows\System32\drivers\etc\hosts y agregamos lo siguiente:
 
